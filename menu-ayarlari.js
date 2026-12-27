@@ -87,7 +87,7 @@ window.SUNDURME_MENU = {
     {
       "id": "visne-soslu-sundurme",
       "kategori": "sundurme",
-      "ad": "Vişne Soslu Sündürme",
+      "ad": "Vişne Soslu Tiftik Etli Sündürme",
       "aciklama": "100gr tiftik dana gerdan eti, cheddar peyniri, biber mix, vişne sos ve yanında turşu sarması ile servis edilir.",
       "fiyat": 500,
       "gorsel": "gorseller/visne-soslu-sundurme.png",
