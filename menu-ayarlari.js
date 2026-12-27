@@ -1,16 +1,6 @@
 // ============================================================================
 // SÜNDÜRME QR MENÜ - DÜZENLEME DOSYASI (menu-ayarlari.js)
 // ============================================================================
-// Fiyat, ürün, açıklama, seçenek, görsel veya tema rengini değiştirmek için
-// sadece bu dosyayı düzenlemeniz yeterlidir.
-//
-// İPUCU:
-// - Bir ürünü silmeden geçici gizlemek için:  "aktif": false
-// - Bir ürünü 'Tükendi' göstermek için:       "tukendi": true
-// - Fiyat değiştirmek için sadece sayıyı güncelleyin (örn: 500 -> 550)
-// - İsterseniz kodla hiç uğraşmadan 'duzenle.html' dosyasını tarayıcıda açıp
-//   görsel panelden düzenleyip bu dosyayı yeniden indirebilirsiniz.
-// ============================================================================
 
 window.SUNDURME_MENU = {
   "ayarlar": {
@@ -84,6 +74,19 @@ window.SUNDURME_MENU = {
     }
   ],
   "urunler": [
+    {
+      "id": "yeni-urun-1798387737860",
+      "kategori": "kahve",
+      "ad": "Türk Kahvesi",
+      "aciklama": "",
+      "fiyat": 150,
+      "gorsel": "gorseller/turk-kahvesi.png",
+      "etiket": "",
+      "oneCikan": true,
+      "aktif": true,
+      "tukendi": false,
+      "secenekler": []
+    },
     {
       "id": "visne-soslu-sundurme",
       "kategori": "sundurme",
@@ -340,6 +343,19 @@ window.SUNDURME_MENU = {
       "gorsel": "gorseller/fuse-tea.png",
       "etiket": "",
       "oneCikan": false,
+      "aktif": true,
+      "tukendi": false,
+      "secenekler": []
+    },
+    {
+      "id": "yeni-urun-1798388001752",
+      "kategori": "icecek",
+      "ad": "Beypazarı Sade Soda",
+      "aciklama": "",
+      "fiyat": 50,
+      "gorsel": "gorseller/beypazari.png",
+      "etiket": "",
+      "oneCikan": true,
       "aktif": true,
       "tukendi": false,
       "secenekler": []
@@ -738,7 +754,7 @@ window.SUNDURME_MENU = {
       "id": "purple-butterfly-fizz",
       "kategori": "mokteyl",
       "ad": "Purple Butterfly Fizz",
-      "aciklama": "Mavi sarmaşık (kelebek bezelye) çayı, mürver çiçeği kordiyali, soda, limon suyu.",
+      "aciklama": "Yaban mersini, mürver çiçeği kordiyali, soda, limon suyu.",
       "fiyat": 220,
       "gorsel": "gorseller/purple-butterfly-fizz.png",
       "etiket": "İmza Mokteyl",
